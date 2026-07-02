@@ -1,0 +1,8 @@
+selenium==4.27.1
+webdriver-manager==4.0.2
+pytest==8.3.4
+pytest-bdd==7.3.0
+pytest-check==2.4.1
+allure-pytest==2.13.5
+allure-python-commons==2.13.5
+PyHamcrest==2.1.0
